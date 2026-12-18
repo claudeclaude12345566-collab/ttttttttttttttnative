@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Neon Breach",
+    "slug": "neon-breach",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": { "package": "com.example.neonbreach" },
+    "ios": { "bundleIdentifier": "com.example.neonbreach" }
+  }
+}
